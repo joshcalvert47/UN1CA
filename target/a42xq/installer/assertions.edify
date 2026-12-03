@@ -1,0 +1,2 @@
+getprop("ro.boot.em.model") == "SM-A426B" && verify_no_downgrade(getprop("ro.boot.bootloader"), "A426BXXS7DXF1") && abort("E3003: This package requires A426BXXS7DXF1 (One UI 4.1) or newer firmware.");
+getprop("ro.boot.em.model") == "SM-A426U1" && verify_no_downgrade(getprop("ro.boot.bootloader"), "A426U1UEU9EXF3") && abort("E3003: This package requires A426U1UEU9EXF3 (One UI 5.1) or newer firmware.");
