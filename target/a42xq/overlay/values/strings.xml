@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Infinity-U notch: 28dp wide, 14dp deep, centered on the top edge -->
+    <string name="config_mainBuiltInDisplayCutout">M 0,0 M -14,0 a 14,14 0 0 0 28,0 Z @dp</string>
+</resources>
