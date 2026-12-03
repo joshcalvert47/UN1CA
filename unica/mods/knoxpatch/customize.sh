@@ -67,8 +67,8 @@ if [ -f "$WORK_DIR/system/system/priv-app/KmxService/KmxService.apk" ]; then
     KMX_TRUSTCHAIN_STATUS="$(find "$KMX_APK" -type f \
         -path '*/com/samsung/android/kmxservice/sdk/trustchain/util/IntegrityStatus.smali' -printf '%P\n' -quit)"
     [ "$KMX_COMMON_ROT" ] && [ "$KMX_FABRIC_ROT" ] && [ "$KMX_TRUSTCHAIN_ROT" ] && \
-        [ "$KMX_COMMON_STATUS" ] && [ "$KMX_FABRIC_STATUS" ] && [ "$KMX_TRUSTCHAIN_STATUS" ] || \
-        ABORT "Knox Matrix integrity classes not found"
+if [ "$KMX_COMMON_STATUS" ] && [ "$KMX_FABRIC_STATUS" ] && [ "$KMX_TRUSTCHAIN_STATUS" ]; then
+    ABORT "Knox Matrix integrity classes not found"
     SMALI_PATCH "system" "system/priv-app/KmxService/KmxService.apk" \
         "$KMX_COMMON_ROT" "return" \
         'getVerifiedBootState()I' '0'
