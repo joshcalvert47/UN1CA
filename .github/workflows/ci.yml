@@ -29,7 +29,7 @@ jobs:
   #         exit $CODE
   generate-matrix:
     name: Generate matrix
-    needs: shellcheck
+ #   needs: shellcheck
     runs-on: ubuntu-24.04
 
     outputs:
